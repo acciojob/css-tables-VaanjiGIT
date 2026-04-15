@@ -1,19 +1,19 @@
 body {
-    font-family: serif;
+	font-family: serif;
 }
 
 table {
-    border-spacing: 10px; /* gap between cells */
+	border-spacing:10px;
 }
 
 th, td {
-    border: 2px solid #ccc;
-    padding: 15px 25px;
-    border-radius: 10px;
-    background-color: #f5f5f5;
-    text-align: left;
+	border: 20px solid #ccc;
+	padding: 15px 25px;
+	border-radius: 10px;
+	background-color: #f5f5f5;
+	text-align:left;
 }
 
 th {
-    font-weight: bold;
+	font-weight: bold;
 }
